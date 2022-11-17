@@ -5,7 +5,7 @@ Things to consider when coding:
 
 1. First project- Landing Page Coding
 > > > User must set up profile
-> > > > Upload Pictures (There's an API for this).
+> > > > Upload Pictures (There's an API for this).<br>
 > > > > Create A Bio
 > > > > Upload Hobbies and Interests (Do we want this to be free form, a drop down menu, pre-identified keywords?)
 
